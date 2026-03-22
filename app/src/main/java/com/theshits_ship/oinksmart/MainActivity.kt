@@ -1,4 +1,4 @@
-package com.theshits_ship.oinksmart
+    package com.theshits_ship.oinksmart
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
